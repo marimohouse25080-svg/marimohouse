@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MarimoHouse 🌿</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      background: #f3f8f5;
+      color: #1b2b1b;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: #2e7d59;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    main {
+      flex: 1;
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      margin-bottom: 2rem;
+    }
+    h2 {
+      border-left: 4px solid #2e7d59;
+      padding-left: 0.5rem;
+      color: #2e7d59;
+      margin-bottom: 1rem;
+    }
+    .marimo-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+    .marimo-gallery img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #2e7d59;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+    a.button {
+      display: inline-block;
+      margin-top: 1rem;
+      background: #2e7d59;
+      color: white;
+      text-decoration: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+    }
+    a.button:hover {
+      background: #256b4a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MarimoHouse 🌿</h1>
+    <p>Due amici e una passione per i marimo portafortuna</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Chi siamo</h2>
+      <p>Ciao! Siamo due amici appassionati di marimo, piccole sfere d’alga giapponesi che portano calma e fortuna. Ci piace coltivarle e condividerle con chi ama la natura e gli acquari!</p>
+    </section>
+
+    <section>
+      <h2>I nostri marimo</h2>
+      <div class="marimo-gallery">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Marimo.jpg" alt="Marimo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Marimo_Algae_Balls.jpg" alt="Marimo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Marimo_in_aquarium.jpg" alt="Marimo in vasetto">
+      </div>
+      <p style="text-align:center;">
+        Ogni marimo è unico 🌱 — scrivici per averne uno!
+      </p>
+    </section>
+
+    <section style="text-align:center;">
+      <h2>Contattaci</h2>
+      <p>Vuoi un marimo o vuoi solo saperne di più?</p>
+      <a href="https://instagram.com/" target="_blank" class="button">Seguici su Instagram</a>
+      <!-- puoi cambiare il link qui sopra con il tuo profilo -->
+    </section>
+  </main>
+
+  <footer>
+    © 2025 MarimoHouse — Creato con 💚 da due amici appassionati di marimo
+  </footer>
+</body>
+</html>
